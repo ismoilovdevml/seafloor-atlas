@@ -310,8 +310,8 @@ export class MarineUI {
       lead: info ? `${info.s.toLocaleString('en-US')} species recorded (OBIS + GBIF); ${info.r.toLocaleString('en-US')} records in OBIS alone${info.e != null ? `; ES50 ${info.e.toFixed(1)}` : ''}${pred ? `; AquaMaps predicts ${pred.toLocaleString('en-US')}` : ''}`
         : `No species records in this cell${pred ? `; AquaMaps predicts ${pred.toLocaleString('en-US')} species` : ''}`,
       facts,
-      // every animal recorded here, with photos, on land and at sea: the sister site
-      links: [{ href: `https://fauna.bristleconelab.org/#at=${cLat.toFixed(2)},${cLon.toFixed(2)}`, label: 'Who lives here: Fauna Atlas' },
+      // every animal recorded here, with photos, on land and at sea: the sister site (Life Atlas)
+      links: [{ href: `https://life.bristleconelab.org/#at=${cLat.toFixed(2)},${cLon.toFixed(2)}`, label: 'Who lives here: Life Atlas' },
         { href: 'https://www.aquamaps.org', label: 'AquaMaps' }, { href: 'https://obis.org', label: 'OBIS' }],
       note: info?.top.length ? 'Most-recorded species, which shows what people looked for as much as what lives here.' : undefined,
       source: 'OBIS (2026) www.obis.org; OBIS speciesgrids (OBIS + GBIF), CC BY-NC 4.0; AquaMaps (www.aquamaps.org, version 10/2019), CC BY-NC 3.0',
