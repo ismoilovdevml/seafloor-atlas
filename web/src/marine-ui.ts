@@ -295,7 +295,7 @@ export class MarineUI {
     }
     for (const [id, name, n] of info?.top ?? []) {
       const k = names.get(id);
-      facts.push([k?.common ? `${k.common} (${name})` : name, `${n.toLocaleString('en-US')} records${k?.iucn ? `, ${IUCN_LABEL[k.iucn] ?? k.iucn}` : ''}`]);
+      facts.push([k?.common ? `${k.common} (${name})` : name, `${n.toLocaleString('en-US')} records in OBIS + GBIF${k?.iucn ? `, ${IUCN_LABEL[k.iucn] ?? k.iucn}` : ''}`]);
     }
     const hx = this.hexAt(lon, lat);
     if (hx && hx.c >= 0) facts.push(['How completely the species are known', `${hx.c} % of the likely species recorded (Chao1, hexagon of ~12,400 km²)`]);
@@ -305,7 +305,9 @@ export class MarineUI {
     return {
       kind: 'Marine life in this 1.4° cell',
       name: `${ns(cLat, 'N', 'S')}, ${ns(cLon, 'E', 'W')}`,
-      lead: info ? `${info.s.toLocaleString('en-US')} species from ${info.r.toLocaleString('en-US')} OBIS records${info.e != null ? `, ES50 ${info.e.toFixed(1)}` : ''}${pred ? `; AquaMaps predicts ${pred.toLocaleString('en-US')}` : ''}`
+      // two sources, named apart: species and the list below come from speciesgrids (OBIS + GBIF), the record count
+      // from the OBIS API alone, so a species can show more records than the cell's OBIS count (32 % of cells)
+      lead: info ? `${info.s.toLocaleString('en-US')} species recorded (OBIS + GBIF); ${info.r.toLocaleString('en-US')} records in OBIS alone${info.e != null ? `; ES50 ${info.e.toFixed(1)}` : ''}${pred ? `; AquaMaps predicts ${pred.toLocaleString('en-US')}` : ''}`
         : `No species records in this cell${pred ? `; AquaMaps predicts ${pred.toLocaleString('en-US')} species` : ''}`,
       facts,
       // every animal recorded here, with photos, on land and at sea: the sister site
