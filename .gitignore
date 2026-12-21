@@ -8,3 +8,6 @@ web/dist/
 web/public/tiles-synthetic/
 .DS_Store
 dataset/build/
+docs/ihr/fig/
+docs/essd/manuscript.blg
+docs/essd/manuscript.log

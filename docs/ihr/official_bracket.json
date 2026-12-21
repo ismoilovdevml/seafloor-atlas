@@ -1,0 +1,371 @@
+{
+ "definition": "share of the ocean that would count as mapped on the Seabed 2030 target cells (Mayer et al. 2018, Table 2, doi:10.3390/geosciences8020063), bracketed from the 15\" TID grid of each release: upper = every measured (TID 10-17) 15\" cell in full; lower = one target cell per measured 15\" cell (credit min(1, s^2/A15)); mixed = TID 11 and 17 in full, other direct codes one target cell. Depth from GEBCO_2026 15\" for every release; ocean mask of pipeline/history.py. An approximation: the official computation is not published.",
+ "target_cells": {
+  "depth_edges_m": [
+   0,
+   1500.0,
+   3000.0,
+   5750.0,
+   11000
+  ],
+  "size_m": [
+   100.0,
+   200.0,
+   400.0,
+   800.0
+  ],
+  "mayer2018_table2_ocean_share": [
+   0.137,
+   0.11,
+   0.726,
+   0.027
+  ],
+  "ocean_share_this_mask": [
+   0.1358377272184659,
+   0.10986242443960238,
+   0.7224200983971699,
+   0.03187974994475944
+  ]
+ },
+ "years": {
+  "2019": {
+   "upper": 0.12427064116600296,
+   "mixed": 0.12281903083196592,
+   "lower": 0.09102094272759466,
+   "official_percent": 15.0,
+   "official_in": "above upper",
+   "official_position_in_bracket": 1.7738223214763305,
+   "official_minus_upper_points": 2.5729358833997034,
+   "official_minus_mixed_points": 2.718096916803407,
+   "upper_equals_history_measured_frac": true,
+   "multibeam_or_combination_share_of_measured": 0.9819486977731043,
+   "by_target_class": [
+    {
+     "size_m": 100.0,
+     "ocean_km2": 49131698.804829374,
+     "upper_share": 0.059121946722449664,
+     "mixed_share": 0.051156867887724514,
+     "lower_share": 0.005919436896327045
+    },
+    {
+     "size_m": 200.0,
+     "ocean_km2": 39736586.131581694,
+     "upper_share": 0.17301172600524206,
+     "mixed_share": 0.16978637397892096,
+     "lower_share": 0.050181826020848905
+    },
+    {
+     "size_m": 400.0,
+     "ocean_km2": 261295057.06408715,
+     "upper_share": 0.12744057353734903,
+     "mixed_share": 0.1274193848484363,
+     "lower_share": 0.11009830988335172
+    },
+    {
+     "size_m": 800.0,
+     "ocean_km2": 11530716.129695902,
+     "upper_share": 0.16206309501759164,
+     "mixed_share": 0.16206309501759164,
+     "lower_share": 0.16206309501759164
+    }
+   ]
+  },
+  "2020": {
+   "upper": 0.18241390118394296,
+   "mixed": 0.18053577991712597,
+   "lower": 0.12187286047834038,
+   "official_percent": 19.0,
+   "official_in": "above upper",
+   "official_position_in_bracket": 1.1253050612880364,
+   "official_minus_upper_points": 0.7586098816057041,
+   "official_minus_mixed_points": 0.9464220082874036,
+   "upper_equals_history_measured_frac": true,
+   "multibeam_or_combination_share_of_measured": 0.9805660796712411,
+   "by_target_class": [
+    {
+     "size_m": 100.0,
+     "ocean_km2": 49131698.804829374,
+     "upper_share": 0.20883020518606618,
+     "mixed_share": 0.19902226398249875,
+     "lower_share": 0.01868370833384925
+    },
+    {
+     "size_m": 200.0,
+     "ocean_km2": 39736586.131581694,
+     "upper_share": 0.25385520907154163,
+     "mixed_share": 0.24971962134132106,
+     "lower_share": 0.07409208114017928
+    },
+    {
+     "size_m": 400.0,
+     "ocean_km2": 261295057.06408715,
+     "upper_share": 0.16213059694427692,
+     "mixed_share": 0.16200395715295554,
+     "lower_share": 0.14141860442295004
+    },
+    {
+     "size_m": 800.0,
+     "ocean_km2": 11530716.129695902,
+     "upper_share": 0.2832936340358072,
+     "mixed_share": 0.2832936340358072,
+     "lower_share": 0.2832936340358072
+    }
+   ]
+  },
+  "2021": {
+   "upper": 0.21914866223726528,
+   "mixed": 0.21607333446738497,
+   "lower": 0.1471535873934734,
+   "official_percent": 20.6,
+   "official_in": "lower-mixed",
+   "official_position_in_bracket": 0.8173671981619022,
+   "official_minus_upper_points": -1.314866223726527,
+   "official_minus_mixed_points": -1.0073334467384953,
+   "upper_equals_history_measured_frac": true,
+   "multibeam_or_combination_share_of_measured": 0.9771826184834209,
+   "by_target_class": [
+    {
+     "size_m": 100.0,
+     "ocean_km2": 49131698.804829374,
+     "upper_share": 0.22895615949617779,
+     "mixed_share": 0.21192831417367447,
+     "lower_share": 0.01830578466261197
+    },
+    {
+     "size_m": 200.0,
+     "ocean_km2": 39736586.131581694,
+     "upper_share": 0.3067743125303144,
+     "mixed_share": 0.30087812026603306,
+     "lower_share": 0.08553665907439671
+    },
+    {
+     "size_m": 400.0,
+     "ocean_km2": 261295057.06408715,
+     "upper_share": 0.19817034394618413,
+     "mixed_share": 0.19801180186660747,
+     "lower_share": 0.17176589901862951
+    },
+    {
+     "size_m": 800.0,
+     "ocean_km2": 11530716.129695902,
+     "upper_share": 0.35077341618540986,
+     "mixed_share": 0.35077341618540986,
+     "lower_share": 0.35077341618540986
+    }
+   ]
+  },
+  "2022": {
+   "upper": 0.2534584606988875,
+   "mixed": 0.24953853696497957,
+   "lower": 0.16652687774072833,
+   "official_percent": 23.4,
+   "official_in": "lower-mixed",
+   "official_position_in_bracket": 0.7761635065560347,
+   "official_minus_upper_points": -1.9458460698887514,
+   "official_minus_mixed_points": -1.5538536964979588,
+   "upper_equals_history_measured_frac": true,
+   "multibeam_or_combination_share_of_measured": 0.9729743954355459,
+   "by_target_class": [
+    {
+     "size_m": 100.0,
+     "ocean_km2": 49131698.804829374,
+     "upper_share": 0.2924059313072732,
+     "mixed_share": 0.27243373922469,
+     "lower_share": 0.02426433560433428
+    },
+    {
+     "size_m": 200.0,
+     "ocean_km2": 39736586.131581694,
+     "upper_share": 0.35674386441312944,
+     "mixed_share": 0.3491078429753833,
+     "lower_share": 0.09795006288313021
+    },
+    {
+     "size_m": 400.0,
+     "ocean_km2": 261295057.06408715,
+     "upper_share": 0.22478823807672862,
+     "mixed_share": 0.22427879111306828,
+     "lower_share": 0.19422967027373922
+    },
+    {
+     "size_m": 800.0,
+     "ocean_km2": 11530716.129695902,
+     "upper_share": 0.381258217761232,
+     "mixed_share": 0.381258217761232,
+     "lower_share": 0.381258217761232
+    }
+   ]
+  },
+  "2023": {
+   "upper": 0.2627182699497229,
+   "mixed": 0.25865703730736433,
+   "lower": 0.17617380281346018,
+   "official_percent": 24.9,
+   "official_in": "lower-mixed",
+   "official_position_in_bracket": 0.8414887698352369,
+   "official_minus_upper_points": -1.3718269949722917,
+   "official_minus_mixed_points": -0.9657037307364336,
+   "upper_equals_history_measured_frac": true,
+   "multibeam_or_combination_share_of_measured": 0.9732743575505176,
+   "by_target_class": [
+    {
+     "size_m": 100.0,
+     "ocean_km2": 49131698.804829374,
+     "upper_share": 0.2781896936497867,
+     "mixed_share": 0.2568490146170829,
+     "lower_share": 0.023446655102901486
+    },
+    {
+     "size_m": 200.0,
+     "ocean_km2": 39736586.131581694,
+     "upper_share": 0.3571127641058953,
+     "mixed_share": 0.34997501921050733,
+     "lower_share": 0.09922203706596007
+    },
+    {
+     "size_m": 400.0,
+     "ocean_km2": 261295057.06408715,
+     "upper_share": 0.23936227448730812,
+     "mixed_share": 0.2388387655942725,
+     "lower_share": 0.20668288019220438
+    },
+    {
+     "size_m": 800.0,
+     "ocean_km2": 11530716.129695902,
+     "upper_share": 0.4007629388618147,
+     "mixed_share": 0.4007629388618147,
+     "lower_share": 0.4007629388618147
+    }
+   ]
+  },
+  "2024": {
+   "upper": 0.28539664489819216,
+   "mixed": 0.27972422122664126,
+   "lower": 0.19050123972218588,
+   "official_percent": 26.1,
+   "official_in": "lower-mixed",
+   "official_position_in_bracket": 0.742910156156215,
+   "official_minus_upper_points": -2.4396644898192155,
+   "official_minus_mixed_points": -1.8724221226641247,
+   "upper_equals_history_measured_frac": true,
+   "multibeam_or_combination_share_of_measured": 0.968816799817196,
+   "by_target_class": [
+    {
+     "size_m": 100.0,
+     "ocean_km2": 49131698.804829374,
+     "upper_share": 0.3091003658828273,
+     "mixed_share": 0.27710470453651237,
+     "lower_share": 0.025925352670511447
+    },
+    {
+     "size_m": 200.0,
+     "ocean_km2": 39736586.131581694,
+     "upper_share": 0.38967515425878313,
+     "mixed_share": 0.3810099330279341,
+     "lower_share": 0.10760366587068042
+    },
+    {
+     "size_m": 400.0,
+     "ocean_km2": 261295057.06408715,
+     "upper_share": 0.2590001234660865,
+     "mixed_share": 0.2584821097210101,
+     "lower_share": 0.2237844678482171
+    },
+    {
+     "size_m": 800.0,
+     "ocean_km2": 11530716.129695902,
+     "upper_share": 0.42320287541951385,
+     "mixed_share": 0.42320287541951385,
+     "lower_share": 0.42320287541951385
+    }
+   ]
+  },
+  "2025": {
+   "upper": 0.2968779370608572,
+   "mixed": 0.2901466006668679,
+   "lower": 0.1979433409328959,
+   "official_percent": 27.3,
+   "official_in": "lower-mixed",
+   "official_position_in_bracket": 0.7586492693620176,
+   "official_minus_upper_points": -2.387793706085717,
+   "official_minus_mixed_points": -1.7146600666867906,
+   "upper_equals_history_measured_frac": true,
+   "multibeam_or_combination_share_of_measured": 0.966731894315744,
+   "by_target_class": [
+    {
+     "size_m": 100.0,
+     "ocean_km2": 49131698.804829374,
+     "upper_share": 0.3200422253452359,
+     "mixed_share": 0.2800907546165436,
+     "lower_share": 0.026390573265108495
+    },
+    {
+     "size_m": 200.0,
+     "ocean_km2": 39736586.131581694,
+     "upper_share": 0.4065012826209127,
+     "mixed_share": 0.397953176137076,
+     "lower_share": 0.11198945457691174
+    },
+    {
+     "size_m": 400.0,
+     "ocean_km2": 261295057.06408715,
+     "upper_share": 0.26964735122928246,
+     "mixed_share": 0.26914168463819943,
+     "lower_share": 0.23270231091324967
+    },
+    {
+     "size_m": 800.0,
+     "ocean_km2": 11530716.129695902,
+     "upper_share": 0.43746409950046655,
+     "mixed_share": 0.43746409950046655,
+     "lower_share": 0.43746409950046655
+    }
+   ]
+  },
+  "2026": {
+   "upper": 0.3081019373651421,
+   "mixed": 0.29784215274254794,
+   "lower": 0.20384597076942307,
+   "official_percent": 28.7,
+   "official_in": "lower-mixed",
+   "official_position_in_bracket": 0.7975949189846311,
+   "official_minus_upper_points": -2.11019373651421,
+   "official_minus_mixed_points": -1.0842152742547961,
+   "upper_equals_history_measured_frac": true,
+   "multibeam_or_combination_share_of_measured": 0.9560321102107524,
+   "by_target_class": [
+    {
+     "size_m": 100.0,
+     "ocean_km2": 49131698.804829374,
+     "upper_share": 0.3475506452111016,
+     "mixed_share": 0.2818282506890752,
+     "lower_share": 0.027948409689695333
+    },
+    {
+     "size_m": 200.0,
+     "ocean_km2": 39736586.131581694,
+     "upper_share": 0.4160922960390028,
+     "mixed_share": 0.4072149974848965,
+     "lower_share": 0.11464284849724363
+    },
+    {
+     "size_m": 400.0,
+     "ocean_km2": 261295057.06408715,
+     "upper_share": 0.27832481149662064,
+     "mixed_share": 0.27783074664082497,
+     "lower_share": 0.2399483069985523
+    },
+    {
+     "size_m": 800.0,
+     "ocean_km2": 11530716.129695902,
+     "upper_share": 0.4426352624960364,
+     "mixed_share": 0.4426352624960364,
+     "lower_share": 0.4426352624960364
+    }
+   ]
+  }
+ },
+ "ocean_km2": 361694058.13019496,
+ "runtime_s": 134.6,
+ "workers": 8
+}
